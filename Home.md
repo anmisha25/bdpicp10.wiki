@@ -9,6 +9,7 @@ by using the spark context,we read the  input data as data frame and have done d
 ## Union of data frames:
 we have divided the given dataset in to different data frames based on the gender and have created two temporary tables. 
 ## Group by treatment
+![](https://github.com/anmisha25/bdpicp10/blob/master/ss4bdp10.PNG)
 # Task 2:
 ## Join query and aggregation
 Here we have performed the join query on the created temporary tables based on the country value.
