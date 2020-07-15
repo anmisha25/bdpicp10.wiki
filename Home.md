@@ -3,6 +3,7 @@ In this ICP, we worked on reading data as Data frames in spark and executing var
 We have created a Spark Session by importing `the SparkSession library from pyspark and defined the App name, Configuration and created the Spark context.
 ## Task 1
 by using the spark context,we read the  input data as data frame and have done different queries such as writing the data frame to a separate file.
+![](https://github.com/anmisha25/bdpicp10/blob/master/ss1bdp10.PNG)
 ## Union of data frames:
 we have divided the given dataset in to different data frames based on the gender and have created two temporary tables. 
 ## Group by treatment
