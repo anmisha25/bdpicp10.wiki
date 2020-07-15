@@ -8,11 +8,13 @@ by using the spark context,we read the  input data as data frame and have done d
 ![](https://github.com/anmisha25/bdpicp10/blob/master/ss3bdp10.PNG)
 ## Union of data frames:
 we have divided the given dataset in to different data frames based on the gender and have created two temporary tables. 
-## Group by treatment
 ![](https://github.com/anmisha25/bdpicp10/blob/master/ss4bdp10.PNG)
+## Group by treatment
+![](https://github.com/anmisha25/bdpicp10/blob/master/ss5bdp10.PNG)
 # Task 2:
 ## Join query and aggregation
 Here we have performed the join query on the created temporary tables based on the country value.
+![](https://github.com/anmisha25/bdpicp10/blob/master/ss6bdp10.PNG)
 ## Fetch 13 row in dataset
 here first we created a temporary view for the top 13 rows and limited to 13 and then we have limited to 1 after arranging them in descending order.
  
