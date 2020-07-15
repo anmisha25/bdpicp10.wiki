@@ -18,7 +18,7 @@ Here we have performed the join query on the created temporary tables based on t
 ![](https://github.com/anmisha25/bdpicp10/blob/master/ss7bdp10.PNG)
 ## Fetch 13 row in dataset
 here first we created a temporary view for the top 13 rows and limited to 13 and then we have limited to 1 after arranging them in descending order.
- 
+ ![](https://github.com/anmisha25/bdpicp10/blob/master/ss8bdp10.PNG)
 
 
 
