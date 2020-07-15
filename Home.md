@@ -15,6 +15,7 @@ we have divided the given dataset in to different data frames based on the gende
 ## Join query and aggregation
 Here we have performed the join query on the created temporary tables based on the country value.
 ![](https://github.com/anmisha25/bdpicp10/blob/master/ss6bdp10.PNG)
+![](https://github.com/anmisha25/bdpicp10/blob/master/ss7bdp10.PNG)
 ## Fetch 13 row in dataset
 here first we created a temporary view for the top 13 rows and limited to 13 and then we have limited to 1 after arranging them in descending order.
  
